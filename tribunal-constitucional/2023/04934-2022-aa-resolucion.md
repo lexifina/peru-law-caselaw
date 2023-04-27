@@ -1,0 +1,377 @@
+---
+court: "Tribunal Constitucional del Perú"
+date: 2023-04-27
+number: "04934-2022-AA"
+url: "https://tc.gob.pe/jurisprudencia/2023/04934-2022-AA%20Resolucion.pdf"
+source: "Tribunal Constitucional del Perú, registro de jurisprudencia (jurisprudencia.sedetc.gob.pe)"
+published: 2023-04-27
+demandante: "María del Carmen Samantha Sipán Challe"
+demandado: "Primera Sala Penal Liquidadora de la Corte Superior de Justicia de Lima"
+sala: "Sala 1"
+distrito: "Distrito Judicial de Lima"
+---
+
+# Tribunal Constitucional, Exp. N.° 04934-2022-AA (Admisión en el PJ)
+
+EXP. N.° 04934-2022-PA/TC
+
+LIMA
+
+MARÍA DEL CARMEN
+
+SAMANTHA SIPÁN
+
+CHALLE
+
+
+
+               AUTO DEL TRIBUNAL CONSTITUCIONAL
+
+
+
+Lima, 18 de abril de 2023
+
+
+
+VISTO
+
+
+
+El recurso de agravio constitucional interpuesto por don Rommel
+
+Gustavo Gameros Roca en representación de doña María del Carmen Samantha
+
+Sipán Challe contra la resolución de foja 173, de fecha 13 de octubre de 2022,
+
+expedida por la Segunda Sala Constitucional Permanente de la Corte Superior
+
+de Justicia de Lima, que confirmó la improcedencia liminar de la demanda de
+
+amparo; y
+
+
+
+ATENDIENDO A QUE
+
+
+
+Demanda
+
+
+
+1. Con fecha 20 de junio de 2019, la parte recurrente interpuso demanda de
+amparo contra la Primera Sala Penal Liquidadora de la Corte Superior de
+
+Justicia de Lima (foja 95), mediante la cual solicita la tutela de sus
+
+derechos fundamentales al debido proceso y a la tutela judicial efectiva.
+
+
+Resoluciones de primera y segunda instancia o grado
+
+
+2. El Sétimo Juzgado Constitucional de la Corte Superior de Justicia de
+
+Lima, con fecha 5 de noviembre de 2019 (foja 105), declaró
+
+improcedente de plano la demanda porque la recurrente no agotó la vía
+
+previa.
+
+
+3. Posteriormente, la Segunda Sala Constitucional Permanente de la Corte
+Superior de Justicia de Lima, mediante Resolución 8, del 13 de octubre
+
+de 2022 (foja 173), confirmó la apelada tras considerar que la recurrente
+
+pretende subsanar la defensa extemporánea que ejerció en el proceso
+
+subyacente, lo que no incide con el contenido constitucionalmente
+
+protegido de los derechos fundamentales invocados.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+EXP. N.° 04934-2022-PA/TC
+
+LIMA
+
+MARÍA DEL CARMEN
+
+SAMANTHA SIPÁN
+
+CHALLE
+
+
+
+Análisis del caso concreto
+
+
+
+4. En el contexto anteriormente descrito se evidencia que, en el presente
+caso, nos encontramos frente a un doble rechazo liminar de la demanda.
+
+
+
+5. Como ya se ha señalado en reiteradas oportunidades, el uso de la facultad
+de rechazar liminarmente la demanda constituía, otrora, una herramienta
+
+válida a la que solo cabía acudir cuando no existía mayor margen de duda
+
+de la carencia de elementos que generen verosimilitud de la amenaza o
+
+vulneración de un derecho fundamental; lo que supone que, si existían
+
+elementos de juicio que admitían un razonable margen de debate o
+
+discusión, la aplicación del dispositivo que establecía tal rechazo liminar
+
+resultaba impertinente. No obstante, el 24 de julio de 2021 entró en vigor
+
+el Nuevo Código Procesal Constitucional (Ley 31307), que establece en
+
+su artículo 6 que no cabe el rechazo liminar de la demanda en los
+
+procesos constitucionales de habeas corpus, amparo, habeas data y de
+
+cumplimiento.
+
+
+
+6. Asimismo, la Primera Disposición Complementaria Final del citado
+Código Procesal Constitucional señaló que las nuevas normas procesales
+
+son de aplicación inmediata, incluso a los procesos en trámite.
+
+
+
+7. En el presente caso, se aprecia que el amparo fue promovido el 20 de
+junio de 2019 y fue rechazado liminarmente el 5 de noviembre de 2019
+
+por el Sétimo Juzgado Constitucional de la Corte Superior de Justicia de
+
+Lima. Luego, con resolución de fecha 13 de octubre de 2022, la Segunda
+
+Sala Constitucional Permanente del mismo distrito judicial confirmó la
+
+apelada.
+
+
+
+8. En tal sentido, si bien el Nuevo Código Procesal Constitucional no se
+encontraba vigente cuando el Sétimo Juzgado Constitucional de la Corte
+
+Superior de Justicia de Lima decidió rechazar liminarmente la demanda,
+
+sí lo estaba cuando la Segunda Sala Constitucional Permanente del
+
+mismo distrito judicial absolvió el grado. Por tanto, no correspondía que
+
+la Sala revisora confirmase la decisión de primer grado, sino que, por el
+
+contrario, declarase su nulidad y ordenase la admisión a trámite de la
+
+demanda.
+
+
+
+9. Por lo expuesto, corresponde aplicar el artículo 116 del Nuevo Código
+Procesal Constitucional, el cual faculta a este Tribunal, frente a
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+EXP. N.° 04934-2022-PA/TC
+
+LIMA
+
+MARÍA DEL CARMEN
+
+SAMANTHA SIPÁN
+
+CHALLE
+
+
+
+resoluciones que han sido expedidas incurriéndose en vicios procesales
+
+que inciden en el sentido de la decisión, a anularlas y retrotraer el
+
+proceso hasta el estado inmediato anterior a la configuración del vicio,
+
+esto es, en el presente caso, nulificar todo lo actuado hasta la calificación
+
+de la demanda y disponer que esta se realice conforme a las reglas
+
+procesales ahora vigentes.
+
+
+
+Por estas consideraciones, el Tribunal Constitucional, con la autoridad
+
+que le confiere la Constitución Política del Perú y con el fundamento de voto
+
+de la magistrada Pacheco Zerga que se agrega,
+
+
+
+RESUELVE
+
+1. Declarar NULA la resolución de fecha 5 de noviembre de 2019 (f. 105)
+expedida por el Sétimo Juzgado Constitucional de la Corte Superior de
+
+Justicia de Lima, que declaró improcedente su demanda; y NULA la
+
+resolución de fecha 13 de octubre de 2022 emitida por la Segunda Sala
+
+Constitucional Permanente del citado distrito judicial (f. 173), que
+
+confirmó la apelada.
+
+
+
+2. ORDENAR la admisión a trámite de la demanda en la primera instancia
+del Poder Judicial.
+
+
+
+Publíquese y notifíquese.
+
+SS.
+
+
+
+MONTEAGUDO VALDEZ
+
+PACHECO ZERGA
+
+OCHOA CARDICH
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+EXP. N.° 04934-2022-PA/TC
+
+LIMA
+
+MARÍA DEL CARMEN
+
+SAMANTHA SIPÁN CHALLE
+
+
+
+FUNDAMENTO DE VOTO DE LA MAGISTRADA PACHECO ZERGA
+
+
+
+Con el mayor respeto por la posición de mis colegas magistrados, emito el
+
+presente fundamento de voto por las siguientes consideraciones.
+
+
+
+1. La razón que me lleva a votar por la admisión a trámite de la presente
+demanda, interpuesta durante la vigencia del derogado Código Procesal
+
+Constitucional, es porque considero que hubo un indebido rechazo liminar.
+
+
+
+2. En efecto, el artículo 47 del referido Código permitía el rechazo liminar de
+la demanda, que la jurisprudencia del Tribunal Constitucional extendió al
+
+hábeas corpus1, pero siempre que la demanda resultara «manifiestamente
+
+improcedente», como expresaba dicho artículo. La jurisprudencia de este
+
+Tribunal se encargó de resaltar que esa facultad constituía una herramienta
+
+válida a la que sólo cabía acudir cuando no existía duda de la carencia de
+
+verosimilitud de la amenaza o vulneración de un derecho fundamental.
+
+
+
+3. No aprecio en la demanda de autos esa manifiesta improcedencia, pues, de
+ella se advierte, más bien, que debe evaluarse si se ha vulnerado o no,
+
+entre otros, el derecho al debido proceso y a la tutela judicial efectiva, en
+
+tanto se alega falta de diligencia en el proceso el haber remitido a la
+
+fiscalía Superior el expediente incompleto, y no haber proveído hasta
+
+cinco escritos de lo que se podría colegir que no han sido merituados ni
+
+analizados.
+
+
+
+4. Por lo tanto, en aplicación del artículo 116 del Nuevo Código Procesal
+Constitucional, deben anularse las resoluciones que han incurrido en vicios
+
+procesales que inciden en el sentido de la decisión y retrotraer el proceso
+
+hasta el estado inmediato anterior a la ocurrencia del vicio. En
+
+consecuencia, corresponde declarar la nulidad todo lo actuado hasta la
+
+calificación de la demanda y disponer que esta sea admitida a trámite.
+
+
+
+S.
+
+
+
+
+
+PACHECO ZERGA
+
+
+
+1 Cfr. sentencia emitida en el expediente 06218-2007-PHC/TC

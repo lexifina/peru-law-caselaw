@@ -1,0 +1,191 @@
+---
+court: "Tribunal Constitucional del Perú"
+date: 2023-09-30
+number: "01982-2022-AA"
+url: "https://tc.gob.pe/jurisprudencia/2023/01982-2022-AA%20CTResolucion2.pdf"
+source: "Tribunal Constitucional del Perú, registro de jurisprudencia (jurisprudencia.sedetc.gob.pe)"
+published: 2023-09-30
+demandante: "Pablo Manuel Quispe Padilla y otros"
+demandado: "La Contraloría General de la República y otros"
+sala: "Sala 2"
+distrito: "Distrito Judicial de Piura"
+---
+
+# Tribunal Constitucional, Exp. N.° 01982-2022-AA (Desistimiento)
+
+EXP. N.° 01982-2022-PA/TC
+
+PIURA
+
+PABLO MANUEL QUISPE
+
+PADILLA Y OTROS
+
+
+
+
+
+AUTO DEL TRIBUNAL CONSTITUCIONAL
+
+
+
+Lima, 25 de setiembre de 2023
+
+
+
+VISTO
+
+
+
+El escrito presentado el 7 de agosto de 2023 por don Bruno Diego Herrera
+
+Pacheco, en calidad de codemandante, solicita que se admita su desistimiento
+
+del recurso de agravio constitucional de autos; y
+
+
+
+ATENDIENDO A QUE
+
+
+
+1. El artículo 50 del Nuevo Código Procesal Constitucional establece, entre
+otros aspectos, que en el proceso de amparo procede el desistimiento.
+
+Asimismo, el artículo 37 del Reglamento Normativo del Tribunal
+
+Constitucional prescribe que “para admitir a trámite el desistimiento debe
+
+ser presentado por escrito con firma legalizada ante el secretario relator
+
+del Tribunal Constitucional, notario o, de ser el caso, el director del Penal
+
+en el que se encuentre recluido el solicitante”.
+
+
+
+2. Respecto al desistimiento del recurso de agravio constitucional, debe
+indicarse que de acuerdo con lo previsto en el artículo 341, segundo
+
+párrafo y 343, segundo párrafo, del Código Procesal Civil —de
+
+aplicación supletoria según lo prevé el artículo IX del Título Preliminar
+
+del Nuevo Código Procesal Constitucional—  el desistimiento es
+
+incondicional y solo perjudica a quien lo hace; además que, el
+
+desistimiento de un medio impugnatorio, como lo es el recurso de agravio
+
+constitucional, tiene como consecuencia dejar firme la resolución
+
+impugnada, esto es, la resolución de segundo grado emitida en el amparo
+
+de autos.
+
+
+
+3. En el presente caso, se advierte de autos que el codemandante, en forma
+individual; y, en atención a lo establecido en el artículo 37 del
+
+Reglamento Normativo del Tribunal Constitucional, ha cumplido con
+
+legalizar su firma ante notario público, conforme obra en el cuaderno del
+
+tribunal constitucional. En consecuencia, corresponde estimar el
+
+desistimiento del recurso de agravio constitucional solicitado.
+
+
+
+
+
+
+
+EXP. N.° 01982-2022-PA/TC
+
+PIURA
+
+PABLO MANUEL QUISPE
+
+PADILLA Y OTROS
+
+
+
+
+
+Por estas consideraciones, el Tribunal Constitucional, con la autoridad que le
+
+confiere la Constitución Política del Perú,
+
+
+
+RESUELVE
+
+
+
+1. Tener por desistido al codemandante don Bruno Diego Herrera Pacheco
+del recurso de agravio constitucional interpuesto en el presente proceso
+
+(de fojas 1982 a 2039) y fundamentos adicionales (de fojas 1971 a 1980);
+
+en consecuencia, queda firme, respecto de él, la resolución de fecha 30
+
+de diciembre de 2021 expedida por la Primera Sala Civil de la Corte
+
+Superior de Justicia de Piura (de fojas 1725 a 1733), y se da por concluido
+
+el proceso.
+
+
+
+2. Continuar la causa respecto a los demás codemandantes.
+
+
+Publíquese y notifíquese.
+
+
+
+SS.
+
+
+
+GUTIÉRREZ TICSE
+
+MORALES SARAVIA
+
+DOMÍNGUEZ HARO
+
+
+
+
+
+
+
+
+		52654669726d6120504446312e36
+	2023-09-30T15:43:09-0500
+	Francisco Morales:TC067-FMORALESS:192.168.1.57:5414F316D6E0:ReFirmaPDF1.6-InBatch
+	MORALES SARAVIA Francisco Humberto FAU 20217267618 soft 18efe6301dcdab02049127ccf88c34e3f169040f
+	En señal de conformidad
+
+
+		52654669726d6120504446312e36
+	2023-09-30T16:21:15-0500
+	Ggutierrez:Mquispes:172.17.10.214:D08E790DB844:ReFirmaPDF1.6-InBatch
+	GUTIERREZ TICSE Luis Gustavo FAU 20217267618 soft 2707204a6b959ea27450e65cdfb5c4ee3e360a93
+	En señal de conformidad
+
+
+		52654669726d6120504446312e36
+	2023-09-30T17:13:57-0500
+	Helder Domínguez:TC064-HDOMINGUEZH:192.168.0.25:5414F316D7D5:ReFirmaPDF1.6-InBatch
+	DOMINGUEZ HARO Helder FAU 20217267618 soft 24e94441f6985bf7255baa06f6570807daf66a32
+	En señal de conformidad
+
+
+		52654669726d6120504446312e36
+	2023-09-30T17:39:55-0500
+	MILAGROS:DESKTOP-79LPRBB:192.168.2.207:1CBFC0553239:ReFirmaPDF1.6-InBatch
+	SUAREZ EGOAVIL ELDA MILAGROS FIR 72752222 hard 810f88eda8f4a10438d3a3ee40331be255f7630e
+	Doy fe

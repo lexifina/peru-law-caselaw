@@ -1,0 +1,530 @@
+---
+court: "Tribunal Constitucional del Perú"
+date: 2024-10-25
+number: "01200-2021-AA"
+url: "https://tc.gob.pe/jurisprudencia/2024/01200-2021-AA%20Aclaracion.pdf"
+source: "Tribunal Constitucional del Perú, registro de jurisprudencia (jurisprudencia.sedetc.gob.pe)"
+published: 2024-10-25
+demandante: "Héctor Mesías Suazo Laura"
+demandado: "Oficina de Normalización Previsional (ONP)"
+sala: "Sala 2"
+distrito: "Distrito Judicial de Junín"
+---
+
+# Tribunal Constitucional, Exp. N.° 01200-2021-AA (Aclaración)
+
+EXP. N.° 01200-2021-PA/TC
+
+JUNÍN
+
+HÉCTOR MESÍAS SUAZO
+
+LAURA
+
+
+
+
+
+AUTO DEL TRIBUNAL CONSTITUCIONAL
+
+
+
+
+
+Lima, 17 de octubre de 2024
+
+
+
+VISTA
+
+
+
+La solicitud de aclaración de la sentencia de 5 de junio de 2024,
+
+formulada con fecha 26 de junio de 2024 por la Oficina de Normalización
+
+Previsional (ONP); y
+
+
+
+
+
+ATENDIENDO A QUE
+
+
+
+1. La recurrente solicita que se aclara por qué razón la sentencia de autos
+
+no se ha pronunciado expresamente sobre los alcances de la Ley 26790,
+
+en cuanto a la empresa aseguradora del Contrato del Seguro de Trabajo
+
+de Riesgo, a la cual no se ha identificado, pese a que se la ha
+
+responsabilizado del pago de la pensión de invalidez por enfermedad
+
+profesional.
+
+
+
+2. Mediante la Resolución N° 121, de fecha 1 de octubre de 2020, el juez
+
+de la causa declaró improcedente la denuncia civil formulada por la
+
+ONP contra Rímac Seguros y Mapfre, por estimar que con la carta de
+
+fecha 17 de agosto de 2019 2 quedaba acreditado que en la fecha de la
+
+contingencia la exempleadora tenía contratada la póliza del seguro
+
+complementario del trabajo de riesgo con la ONP. Por tanto, habiendo
+
+la ONP consentido dicha resolución judicial, carecía de objeto
+
+pronunciarse al respecto. Por consiguiente, la solicitud de aclaración
+
+deviene improcedente.
+
+
+
+Por estas consideraciones, el Tribunal Constitucional, con la autoridad
+
+que le confiere la Constitución Política del Perú,
+
+
+
+
+1 Fojas 177.
+2 Fojas 141.
+
+E
+st
+
+a
+es
+
+ u
+na
+
+ r
+ep
+
+re
+se
+
+nt
+ac
+
+ió
+n
+
+im
+pr
+
+es
+a
+
+cu
+ya
+
+ a
+ut
+
+en
+tic
+
+id
+ad
+
+ p
+ue
+
+de
+ s
+
+er
+ c
+
+on
+tr
+
+as
+ta
+
+da
+ c
+
+on
+ la
+
+ r
+ep
+
+re
+se
+
+nt
+ac
+
+ió
+n
+
+im
+pr
+
+im
+ib
+
+le
+lo
+
+ca
+liz
+
+ad
+a
+
+en
+ la
+
+ s
+ed
+
+e
+di
+
+gi
+ta
+
+l d
+el
+
+ T
+rib
+
+un
+al
+
+ C
+on
+
+st
+itu
+
+ci
+on
+
+al
+. L
+
+a
+ve
+
+rif
+ic
+
+ac
+ió
+
+n
+pu
+
+ed
+e
+
+se
+r
+
+ef
+ec
+
+tu
+ad
+
+a
+a
+
+pa
+rt
+
+ir
+de
+
+ la
+ fe
+
+ch
+a
+
+de
+ p
+
+ub
+lic
+
+ac
+ió
+
+n
+w
+
+eb
+ d
+
+e
+la
+
+ p
+re
+
+se
+nt
+
+e
+re
+
+so
+lu
+
+ci
+ón
+
+. B
+as
+
+e
+le
+
+ga
+l:
+
+D
+ec
+
+re
+to
+
+ L
+eg
+
+is
+la
+
+tiv
+o
+
+N
+.°
+
+ 1
+41
+
+2,
+ D
+
+ec
+re
+
+to
+ S
+
+up
+re
+
+m
+o
+
+N
+.°
+
+02
+9-
+
+20
+21
+
+-P
+C
+
+M
+ y
+
+ la
+ D
+
+ire
+ct
+
+iv
+a
+
+N
+.°
+
+ 0
+02
+
+-2
+02
+
+1-
+P
+
+C
+M
+
+/S
+G
+
+T
+D
+
+.
+
+U
+R
+
+L:
+ h
+
+ttp
+s:
+
+//w
+w
+
+w
+.tc
+
+.g
+ob
+
+.p
+e/
+
+ju
+ris
+
+pr
+ud
+
+en
+ci
+
+a/
+20
+
+24
+/0
+
+12
+00
+
+-2
+02
+
+1-
+A
+
+A
+%
+
+20
+A
+
+cl
+ar
+
+ac
+io
+
+n.
+pd
+
+f
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+EXP. N.° 01200-2021-PA/TC
+
+JUNÍN
+
+HÉCTOR MESÍAS SUAZO
+
+LAURA
+
+
+
+RESUELVE
+
+
+
+Declarar IMPROCEDENTE la solicitud de aclaración.
+
+
+
+Publíquese y notifíquese.
+
+
+
+SS.
+
+
+
+GUTIÉRREZ TICSE
+
+MORALES SARAVIA
+
+DOMÍNGUEZ HARO
+
+
+
+PONENTE GUTIÉRREZ TICSE
+
+
+
+
+		52654669726d6120504446312e36
+	2024-10-22T15:48:21-0500
+	Francisco Morales:TC067-FMORALESS:192.168.1.51:5414F316D6E0:ReFirmaPDF1.6-InBatch
+	MORALES SARAVIA Francisco Humberto FAU 20217267618 soft e02b02fcda82782c4270dfdc9761dea0bfac8b4d
+	En señal de conformidad
+
+
+		52654669726d6120504446312e36
+	2024-10-22T17:53:03-0500
+	Ggutierrez:Mquispes:172.17.11.73:D08E790DB844:ReFirmaPDF1.6-InBatch
+	GUTIERREZ TICSE Luis Gustavo FAU 20217267618 soft 46890a5b5a240b47e115d22cb027379d9fd14511
+	En señal de conformidad
+
+
+		52654669726d6120504446312e36
+	2024-10-23T15:08:43-0500
+	Helder Dominguez:Hdominguez-058:172.30.0.36:5414F316D8D9:ReFirmaPDF1.6-InBatch
+	DOMINGUEZ HARO Helder FAU 20217267618 soft fe6b26527753f29a6ffe0a710383e2ee72cde90e
+	En señal de conformidad
+
+
+		52654669726d6120504446312e36
+	2024-10-24T09:19:25-0500
+	Mhanda:Mhandav:172.17.11.134:E4A8DF9BA886:ReFirmaPDF1.6-InBatch
+	HANDA VARGAS DE PRETEL Miriam FAU 20217267618 soft 3f0e0063153528c4bbd299361fab9c96f4119225
+	Doy fe

@@ -1,0 +1,537 @@
+---
+court: "Tribunal Constitucional del Perú"
+date: 2024-12-20
+number: "00126-2024-Q"
+url: "https://tc.gob.pe/jurisprudencia/2024/00126-2024-Q%20Resolucion.pdf"
+source: "Tribunal Constitucional del Perú, registro de jurisprudencia (jurisprudencia.sedetc.gob.pe)"
+published: 2024-12-20
+demandante: "Elvira Domitila Rodríguez Apolitano"
+demandado: "Segunda Sala Constitucional de la Corte Superior de Justicia de Lima"
+sala: "Sala 2"
+distrito: "Distrito Judicial de Lima"
+---
+
+# Tribunal Constitucional, Exp. N.° 00126-2024-Q
+
+EXP. N.° 00126-2024-Q/TC
+
+LIMA
+
+ELVIRA DOMITILA RODRÍGUEZ
+
+APOLITANO
+
+
+
+AUTO DEL TRIBUNAL CONSTITUCIONAL
+
+Lima, 12 de diciembre de 2024
+
+VISTO
+
+El recurso de queja interpuesto por doña Elvira Domitila Rodríguez
+
+Apolitano contra la Resolución 6, de fecha 30 de setiembre de 20241, emitida
+
+por la Segunda Sala Constitucional de la Corte Superior de Justicia de Lima,
+
+que declaró improcedente su recurso de agravio constitucional; y
+
+ATENDIENDO A QUE
+
+1. Conforme lo dispone el artículo 25 del Nuevo Código Procesal
+
+Constitucional, corresponde al Tribunal Constitucional conocer el recurso
+
+de queja interpuesto contra la resolución denegatoria del recurso de
+
+agravio constitucional, siendo su objeto verificar que esta haya sido
+
+expedida conforme a ley.
+
+2. Cabe señalar que, al resolver el recurso de queja, debe evaluarse la
+
+procedibilidad del recurso de agravio constitucional, verificando
+
+fundamentalmente si este ha sido interpuesto contra una resolución
+
+denegatoria de segunda instancia o grado de una demanda de habeas
+
+corpus, amparo, habeas data y cumplimiento.
+
+3. Además, de conformidad con el artículo 25 del Código Procesal
+
+Constitucional, concordante con el artículo 54 del Reglamento Normativo
+
+del Tribunal Constitucional, para la interposición del recurso de queja se
+
+requiere anexar al escrito que contiene el recurso y su fundamentación
+
+copia de la resolución recurrida, del recurso de agravio constitucional, del
+
+auto denegatorio y de las respectivas cédulas de notificación certificadas
+
+por abogado, salvo en el caso del proceso de habeas corpus.
+
+4. En el presente caso, se advierte que el actor no ha cumplido con adjuntar
+
+correctamente las piezas procesales expuestas en el fundamento supra; en
+
+concreto, las copias de la resolución recurrida y del auto denegatorio, así
+
+como las de las respectivas cédulas de notificación no se encuentran
+
+debidamente certificadas por abogado. Sin embargo, disponer la
+
+subsanación de tales omisiones resulta innecesario, puesto que el recurso
+
+de agravio constitucional es palmariamente improcedente al haber sido
+
+interpuesto en forma impertinente.
+
+
+1 Fojas 5 reverso.
+
+E
+st
+
+a
+es
+
+ u
+na
+
+ r
+ep
+
+re
+se
+
+nt
+ac
+
+ió
+n
+
+im
+pr
+
+es
+a
+
+cu
+ya
+
+ a
+ut
+
+en
+tic
+
+id
+ad
+
+ p
+ue
+
+de
+ s
+
+er
+ c
+
+on
+tr
+
+as
+ta
+
+da
+ c
+
+on
+ la
+
+ r
+ep
+
+re
+se
+
+nt
+ac
+
+ió
+n
+
+im
+pr
+
+im
+ib
+
+le
+lo
+
+ca
+liz
+
+ad
+a
+
+en
+ la
+
+ s
+ed
+
+e
+di
+
+gi
+ta
+
+l d
+el
+
+ T
+rib
+
+un
+al
+
+ C
+on
+
+st
+itu
+
+ci
+on
+
+al
+. L
+
+a
+ve
+
+rif
+ic
+
+ac
+ió
+
+n
+pu
+
+ed
+e
+
+se
+r
+
+ef
+ec
+
+tu
+ad
+
+a
+a
+
+pa
+rt
+
+ir
+de
+
+ la
+ fe
+
+ch
+a
+
+de
+ p
+
+ub
+lic
+
+ac
+ió
+
+n
+w
+
+eb
+ d
+
+e
+la
+
+ p
+re
+
+se
+nt
+
+e
+re
+
+so
+lu
+
+ci
+ón
+
+. B
+as
+
+e
+le
+
+ga
+l:
+
+D
+ec
+
+re
+to
+
+ L
+eg
+
+is
+la
+
+tiv
+o
+
+N
+.°
+
+ 1
+41
+
+2,
+ D
+
+ec
+re
+
+to
+ S
+
+up
+re
+
+m
+o
+
+N
+.°
+
+02
+9-
+
+20
+21
+
+-P
+C
+
+M
+ y
+
+ la
+ D
+
+ire
+ct
+
+iv
+a
+
+N
+.°
+
+ 0
+02
+
+-2
+02
+
+1-
+P
+
+C
+M
+
+/S
+G
+
+T
+D
+
+.
+
+U
+R
+
+L:
+ h
+
+ttp
+s:
+
+//w
+w
+
+w
+.tc
+
+.g
+ob
+
+.p
+e/
+
+ju
+ris
+
+pr
+ud
+
+en
+ci
+
+a/
+20
+
+24
+/0
+
+01
+26
+
+-2
+02
+
+4-
+Q
+
+%
+20
+
+R
+es
+
+ol
+uc
+
+io
+n.
+
+pd
+f
+
+
+
+EXP. N.° 00126-2024-Q/TC
+
+LIMA
+
+ELVIRA DOMITILA RODRÍGUEZ
+
+APOLITANO
+
+
+
+5. En efecto, de la revisión de los actuados se advierte que el recurso de
+
+agravio constitucional ha sido interpuesto contra la decisión de primer
+
+grado que declaró improcedente la demanda, cual es la Resolución 5, de
+
+fecha 9 de setiembre de 20242. Así, no se satisface uno de los requisitos
+
+de procedencia establecidos en el artículo 24 del Código Procesal
+
+Constitucional vigente; es decir, que el recurso de agravio constitucional
+
+sea interpuesto contra una resolución denegatoria de segunda instancia o
+
+grado. Siendo ello así, la queja de vista debe ser desestimada de plano, en
+
+atención a los principios de economía y celeridad procesal.
+
+6. Más aún si en la resolución recurrida se advierte que su recurso de agravio
+
+constitucional, debidamente entendido como de apelación, fue interpuesto
+
+de manera extemporánea de acuerdo con el artículo 22 del Código
+
+Procesal Constitucional. Así, la resolución recurrida se le notificó el 11 de
+
+setiembre de 2024, pero, conforme lo señala el mismo recurrente en el
+
+presente recurso, interpuso su impugnación el 24 de setiembre de 2024,
+
+por lo que también deviene extemporáneo.
+
+Por estas consideraciones, el Tribunal Constitucional, con la autoridad
+
+que le confiere la Constitución Política del Perú,
+
+RESUELVE
+
+Declarar IMPROCEDENTE el recurso de queja.
+
+Publíquese y notifíquese.
+
+SS.
+
+
+
+GUTIÉRREZ TICSE
+
+DOMÍNGUEZ HARO
+
+OCHOA CARDICH
+
+
+
+
+
+2 Fojas 13.
+
+PONENTE OCHOA CARDICH
+
+
+		52654669726d6120504446312e36
+	2024-12-13T12:14:03-0500
+	Ggutierrez:Mquispes:172.17.11.73:D08E790DB844:ReFirmaPDF1.6-InBatch
+	GUTIERREZ TICSE Luis Gustavo FAU 20217267618 soft 332bcd77b387c39129c20d048733bceb8b847be0
+	En señal de conformidad
+
+
+		52654669726d6120504446312e36
+	2024-12-16T13:11:27-0500
+	César Ochoa:TC62-COCHOA:192.168.11.140:2C8DB1DD4FA0:ReFirmaPDF1.6-InBatch
+	OCHOA CARDICH Cesar Augusto FIR 06626828 hard fd75cc34cf31d4630d532af2e83f3f3b5807c508
+	En señal de conformidad
+
+
+		52654669726d6120504446312e36
+	2024-12-17T16:18:38-0500
+	Helder Dominguez:Hdominguez-058:192.168.68.106:5414F316D8D9:ReFirmaPDF1.6-InBatch
+	DOMINGUEZ HARO Helder FAU 20217267618 soft 1625fa378520e5c014bddab5553e5fb9e10cfc55
+	En señal de conformidad
+
+
+		52654669726d6120504446312e36
+	2024-12-19T17:13:20-0500
+	Mhanda:Mhandav:172.17.11.134:E4A8DF9BA886:ReFirmaPDF1.6-InBatch
+	HANDA VARGAS DE PRETEL Miriam FAU 20217267618 soft 2bab90931bfbe272e24308dd1a67c92a757e4cc3
+	Doy fe

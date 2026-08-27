@@ -1,0 +1,1 @@
+Built by Lexifina's pecaselaw scripts: fetch.py reads the Tribunal Constitucional register (jurisbackend.sedetc.gob.pe, Relación cronológica) month by month; build.py writes one file and one commit per decision in publication order and leaves out protected cases.
